@@ -16,8 +16,11 @@ make.fun post. Never buy, bot or self-make engagement.
 Why these drafts are not in POSTS.json yet: X returns HTTP 403 from this
 machine. Session 1 tried the cloud browser 3 times; session 2 tried the
 user's Chrome through the agent browser (12:54–12:56 UTC, "Access to x.com
-was denied") — both blocked, 0 posts made. Post them from the user's own
-device, signed in as @MooniToken, then put the 4 addresses in POSTS.json.
+was denied"); session 3 tried again (16:22–16:29 UTC, reload + 30 s wait +
+fresh browser — same "Access to x.com was denied", HTTP ERROR 403, no
+CAPTCHA to solve). All three blocked, 0 posts made. Post them from the
+user's own device, signed in as @MooniToken, then put the 4 addresses in
+POSTS.json.
 
 ## Post 1 — READY TO POST
 

@@ -18,11 +18,12 @@ Four posts of my own on X, all from one public account (@MooniToken), each one a
 | 4 | To be posted — pick the next newest pool post at posting time | _newest @makefunai post ≥ floor, see `DRAFT-POSTS.md`_ |
 
 > Status 30 Nov 2026: X returns HTTP 403 from this machine, so the posts
-> could not be made here — session 1 (cloud browser, 3 tries) and session 2
-> (user's Chrome via the agent browser, 12:54–12:56 UTC, "Access to x.com
-> was denied") both hit the same block. Post them from the user's own
-> device (@MooniToken), then fill this table and `POSTS.json` with the real
-> addresses.
+> could not be made here — session 1 (cloud browser, 3 tries), session 2
+> (user's Chrome via the agent browser, 12:54–12:56 UTC) and session 3
+> (16:22–16:29 UTC, reload + fresh browser) all hit the same
+> "Access to x.com was denied", HTTP ERROR 403, with no CAPTCHA to solve.
+> Post them from the user's own device (@MooniToken), then fill this table
+> and `POSTS.json` with the real addresses.
 
 The pool is make.fun's own posts from the floor post [2126921423385944263](https://x.com/makefunai/status/2126921423385944263) on. One post of mine per make.fun post, never the same one twice. The posts stay up and the account stays public until the results are out.
 
